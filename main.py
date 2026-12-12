@@ -8,10 +8,12 @@ on the final words: the back of the queue is that way.
 
 import os
 
-LINE = (
-    "Log in again. Two hours in the queue, and your session expired "
-    "at the front of the line — the back is that way."
-)
+# Three beats, in order: the login command, the two hours just thrown
+# away at the front of the queue, and the sting on the final words.
+COMMAND = "Log in again."
+WAIT = "Two hours in the queue, and your session expired at the front of the line"
+STING = "the back is that way."
+LINE = f"{COMMAND} {WAIT} — {STING}"
 
 
 def main() -> None:
